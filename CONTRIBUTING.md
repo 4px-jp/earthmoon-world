@@ -39,9 +39,9 @@ The maintainer copies the merged text into the app and the website, checks the p
 
 By sending a translation or a fix (a pull request, an issue, or an email from the website), you agree to all of the following:
 
-- **It is free.** You receive no payment. The thank-you gifts below (wallpapers, the name listing and the TestFlight invitation) are a thank-you, not payment or a promise, and may change or end.
+- **This is volunteer help.** There is no payment. The thank-you gifts below (wallpapers, the name listing and the TestFlight invitation) are a token of our thanks, not payment or a promise, and may change or end.
 - **All rights go to the developer.** All rights in what you send, including the copyright (including the rights under Articles 27 and 28 of the Copyright Act of Japan), are transferred to 4px LLC, the developer of Earth and Moon. You will not exercise moral rights against 4px LLC or anyone 4px LLC allows to use it. 4px LLC may use, change, or not use what you send, anywhere (the app, the website, App Store pages and others), without asking you.
-- **You receive nothing else.** You get no rights to the app, its code, its content or its name.
+- **App rights are not included.** Sending a fix does not give you any rights to the app, its code, its content or its name.
 - **It is yours to give.** What you send is your own work. Do not copy it from other apps, books or websites.
 
 If you cannot agree to these terms, please do not send a fix. We cannot accept it.

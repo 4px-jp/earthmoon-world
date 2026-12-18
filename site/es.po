@@ -13300,11 +13300,11 @@ msgstr "Condiciones"
 msgid "By sending a fix, you agree to all of the following. If you cannot agree, please do not send a fix. We cannot accept it."
 msgstr "Al enviar una corrección, aceptas todo lo siguiente. Si no puedes aceptarlo, no envíes ninguna corrección: no podremos aceptarla."
 
-msgid "It is free."
-msgstr "Es gratuito."
+msgid "This is volunteer help."
+msgstr "Es una colaboración voluntaria."
 
-msgid "You receive no payment. The thank-you gifts in 03 (wallpapers, the name listing and the TestFlight invitation) are a thank-you, not payment or a promise, and may change or end."
-msgstr "No recibes ningún pago. Los agradecimientos de 03 (fondos de pantalla, el nombre en la lista y la invitación a TestFlight) son un gesto de gratitud, no un pago ni una promesa, y pueden cambiar o terminar."
+msgid "There is no payment. The thank-you gifts in 03 (wallpapers, the name listing and the TestFlight invitation) are a token of our thanks, not payment or a promise, and may change or end."
+msgstr "No hay ningún pago. Los agradecimientos de 03 (fondos de pantalla, el nombre en la lista y la invitación a TestFlight) son una muestra de nuestra gratitud, no un pago ni una promesa, y pueden cambiar o terminar."
 
 msgid "All rights go to 4px LLC."
 msgstr "Todos los derechos pasan a 4px LLC."
@@ -13312,11 +13312,11 @@ msgstr "Todos los derechos pasan a 4px LLC."
 msgid "All rights in what you send, including the copyright (including the rights under Articles 27 and 28 of the Copyright Act of Japan), are transferred to 4px LLC, the developer of Earth and Moon. You will not exercise moral rights against 4px LLC or anyone it allows to use what you send. 4px LLC may use, change or not use it anywhere (the app, this website, App Store pages and others) without asking you."
 msgstr "Todos los derechos sobre lo que envíes, incluidos los derechos de autor (incluidos los derechos de los artículos 27 y 28 de la Ley de Derechos de Autor de Japón), se transfieren a 4px LLC, la desarrolladora de Tierra y Luna. No ejercerás los derechos morales frente a 4px LLC ni frente a quien 4px LLC autorice a usar lo que envíes. 4px LLC puede usarlo, cambiarlo o no usarlo en cualquier lugar (la app, este sitio, las páginas del App Store y otros) sin pedirte permiso."
 
-msgid "You receive nothing else."
-msgstr "No recibes nada más."
+msgid "App rights are not included."
+msgstr "No incluye derechos sobre la app."
 
-msgid "You get no rights to the app, its code, its content or its name."
-msgstr "No obtienes ningún derecho sobre la app, su código, su contenido ni su nombre."
+msgid "Sending a fix does not give you any rights to the app, its code, its content or its name."
+msgstr "Enviar una corrección no te da ningún derecho sobre la app, su código, su contenido ni su nombre."
 
 msgid "It must be your own work."
 msgstr "Debe ser obra tuya."
@@ -13486,8 +13486,8 @@ msgstr "En inglés, español, francés o árabe."
 msgid "Will I be paid?"
 msgstr "¿Recibiré algún pago?"
 
-msgid "No. It is free. The wallpapers, the name listing and the TestFlight invitation are thank-yous, not payment."
-msgstr "No. Es gratuito. Los fondos de pantalla, el nombre en la lista y la invitación a TestFlight son agradecimientos, no un pago."
+msgid "No. This is volunteer help. The wallpapers, the name listing and the TestFlight invitation are a token of our thanks, not payment."
+msgstr "No. Es una colaboración voluntaria. Los fondos de pantalla, el nombre en la lista y la invitación a TestFlight son una muestra de nuestra gratitud, no un pago."
 
 msgid "Can I send fixes to the Japanese or English text?"
 msgstr "¿Puedo enviar correcciones del texto en japonés o en inglés?"
