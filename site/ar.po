@@ -13303,8 +13303,8 @@ msgstr "بإرسالك تصحيحًا، فإنك توافق على كل ما ي�
 msgid "It is free."
 msgstr "الإرسال مجاني."
 
-msgid "You receive no payment or compensation of any kind."
-msgstr "لا تحصل على أي أجر أو تعويض من أي نوع."
+msgid "You receive no payment. The thank-you gifts in 03 (wallpapers, the name listing and the TestFlight invitation) are a thank-you, not payment or a promise, and may change or end."
+msgstr "لا تتلقى أي أجر. هدايا الشكر في القسم 03 (الخلفيات وذكر الاسم والدعوة إلى TestFlight) تعبير عن الشكر، وليست أجرًا ولا وعدًا، وقد تتغير أو تتوقف."
 
 msgid "All rights go to 4px LLC."
 msgstr "تنتقل جميع الحقوق إلى 4px LLC."

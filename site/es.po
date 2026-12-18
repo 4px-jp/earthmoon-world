@@ -13303,8 +13303,8 @@ msgstr "Al enviar una corrección, aceptas todo lo siguiente. Si no puedes acept
 msgid "It is free."
 msgstr "Es gratuito."
 
-msgid "You receive no payment or compensation of any kind."
-msgstr "No recibes ningún pago ni compensación de ningún tipo."
+msgid "You receive no payment. The thank-you gifts in 03 (wallpapers, the name listing and the TestFlight invitation) are a thank-you, not payment or a promise, and may change or end."
+msgstr "No recibes ningún pago. Los agradecimientos de 03 (fondos de pantalla, el nombre en la lista y la invitación a TestFlight) son un gesto de gratitud, no un pago ni una promesa, y pueden cambiar o terminar."
 
 msgid "All rights go to 4px LLC."
 msgstr "Todos los derechos pasan a 4px LLC."
