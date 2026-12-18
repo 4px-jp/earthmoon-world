@@ -1,0 +1,48 @@
+name: Translation fix
+description: Tell us about a wrong or unnatural translation. No GitHub experience needed.
+title: "[fix] "
+labels: [translation]
+body:
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [Español, Français, العربية]
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where did you see it?
+      description: The screen in the app, or the page address on the website
+      placeholder: "Moon tab › Coming full and new moons  /  https://earthmoon.4px.jp/es/moon/"
+  - type: textarea
+    id: now
+    attributes:
+      label: The text now
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Your suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why (optional)
+      description: For example, the usual term in your language, or a source
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the supporters page (optional)
+      description: Leave empty if you prefer not to be listed
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      description: "Read the terms in CONTRIBUTING.md: the fix is free, and all rights go to 4px LLC."
+      options:
+        - label: I agree to the terms. I receive no payment and no rights.
+          required: true

@@ -1,0 +1,58 @@
+en,es,fr,ar,note
+Earth and Moon,Tierra y Luna,Terre et Lune,الأرض والقمر,the app name
+Field guide,Guía de campo,Guide de terrain,الدليل الميداني,"the series name of the site pages (Field guide 01, 02 ...)"
+Day–night line,Línea día/noche,Limite jour-nuit,خط الليل والنهار,the line between day and night on the globe
+Find in sky,Buscar en el cielo,Repérer dans le ciel,البحث في السماء,
+Moon up close,La Luna de cerca,Lune en gros plan,القمر عن قرب,
+Moon age,Edad lunar,Âge de la Lune,عمر القمر,days since the new moon
+Lit fraction,Fracción iluminada,Fraction éclairée,نسبة الإضاءة,how much of the Moon's disc is lit
+Apparent size,Tamaño aparente,Taille apparente,الحجم الظاهري,
+New moon,Luna nueva,Nouvelle lune,المحاق,
+Full moon,Luna llena,Pleine lune,البدر,
+First quarter,Cuarto creciente,Premier quartier,التربيع الأول,
+Last quarter,Cuarto menguante,Dernier quartier,التربيع الأخير,
+Waxing crescent,Luna creciente,Premier croissant,هلال متزايد,
+Waxing gibbous,Gibosa creciente,Gibbeuse croissante,أحدب متزايد,
+Waning gibbous,Gibosa menguante,Gibbeuse décroissante,الأحدب المتناقص,
+Waning crescent,,,,
+Supermoon,Superluna,Superlune,القمر العملاق,
+Micromoon (far full moon),Microluna (luna llena lejana),Micro Lune (pleine lune lointaine),القمر الصغير (بدر بعيد),
+Moonrise,Salida de la Luna,Lever de la Lune,طلوع القمر,
+Moonset,Puesta de la Luna,Coucher de la Lune,غروب القمر,
+Wolf Moon,Luna del Lobo,Lune du loup,قمر الذئب,traditional full moon names: keep one consistent name per language
+Snow Moon,Luna de Nieve,Lune des neiges,قمر الثلج,
+Worm Moon,Luna del Gusano,Lune du ver,قمر الدودة,
+Pink Moon,Luna Rosa,Lune rose,القمر الوردي,
+Flower Moon,Luna de las Flores,Lune des fleurs,قمر الزهور,
+Strawberry Moon,Luna de Fresa,Lune des fraises,قمر الفراولة,
+Buck Moon,Luna del Ciervo,Lune du cerf,قمر الأيل,
+Sturgeon Moon,Luna del Esturión,Lune de l’esturgeon,قمر سمك الحفش,
+Harvest Moon,Luna de la Cosecha,Lune des moissons,قمر الحصاد,
+Hunter's Moon,Luna del Cazador,Lune du chasseur,قمر الصياد,
+Beaver Moon,Luna del Castor,Lune du castor,قمر القندس,
+Cold Moon,Luna Fría,Lune froide,القمر البارد,
+Blue moon,Luna Azul,Lune bleue,القمر الأزرق,
+Solar eclipse,Eclipse solar,Éclipse de Soleil,كسوف الشمس,
+Lunar eclipse,Eclipse lunar,Éclipse de Lune,خسوف القمر,
+Total solar eclipse,Eclipse total de Sol,Éclipse totale de Soleil,كسوف كلي للشمس,
+Annular solar eclipse,Eclipse anular de Sol,Éclipse annulaire de Soleil,كسوف حلقي للشمس,
+Total lunar eclipse,Eclipse total de Luna,Éclipse totale de Lune,خسوف كلي للقمر,
+Partial lunar eclipse,Eclipse parcial de Luna,Éclipse partielle de Lune,خسوف جزئي للقمر,
+Penumbral lunar eclipse,Eclipse penumbral de Luna,Éclipse pénombrale de Lune,خسوف شبه ظلي للقمر,
+Totality,Totalidad,Totalité,الخسوف الكلي,
+Earth's shadow,Sombra de la Tierra,Ombre de la Terre,ظل الأرض,
+Corona,,,,
+Sunrise,Salida del sol,Lever du Soleil,الشروق,
+Sunset,Puesta del sol,Coucher du Soleil,الغروب,
+Equinox,Equinoccio,Équinoxe,الاعتدال,
+Solstice,Solsticio,Solstice,الانقلاب,
+Max elevation {m}°,Altura máxima {m}°,Hauteur maximale {m}°,أقصى ارتفاع {m}°,angle above the horizon
+Magnitude,,,,brightness of the ISS or a planet (smaller is brighter)
+Meteor showers,Lluvias de meteoros,Pluies de météores,زخات الشهب,
+Planets,Planetas,Planètes,الكواكب,
+ISS,ISS,ISS,المحطة الفضائية,"International Space Station, usually kept as ISS"
+Pass,,,,one visible pass of the ISS over the place
+Next visible passes,Próximos pasos visibles,Prochains passages visibles,مواعيد المرور المرئي القادمة,
+Rain radar,Radar de lluvia,Radar de pluie,رادار الأمطار,
+Pressure,Presión,Pression,الضغط,
+Forecast,Pronóstico,Prévisions,التوقعات,

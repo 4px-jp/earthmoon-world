@@ -1,0 +1,15 @@
+name: check translations
+on:
+  pull_request:
+    paths: ['site/**', 'app/**', 'glossary.csv']
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tools/check.py --base origin/${{ github.base_ref }}
